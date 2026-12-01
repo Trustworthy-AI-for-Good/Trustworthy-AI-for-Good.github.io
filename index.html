@@ -842,8 +842,14 @@
       height: 100px;
       object-fit: contain;
     }
-    .sponsors-grid .org-card img.sponsor-logo-wide {
-      width: 150px;
+    .sponsors-grid .org-card img.sponsor-logo-box {
+      box-sizing: border-box;
+      padding: 8px;
+      border-radius: 12px;
+    }
+    .sponsors-grid .org-card img.sponsor-logo-meta {
+      box-sizing: border-box;
+      padding: 4px 8px 4px 2px;
     }
     /* ===== FOOTER (Google Sites style) ===== */
     .gsites-footer {
@@ -1363,7 +1369,7 @@
     <h2>Sponsors</h2>
     <div class="sponsors-grid">
       <div class="org-card">
-        <img class="sponsor-logo-wide" src="images/cosai_logo.png" alt="Coalition for Secure AI (CoSAI)" />
+        <img class="sponsor-logo-box" src="images/cosai_logo.png" alt="Coalition for Secure AI (CoSAI)" />
         <h4><a href="https://www.coalitionforsecureai.org/" target="_blank" rel="noopener">Coalition for Secure AI (CoSAI)</a></h4>
       </div>
       <div class="org-card">
@@ -1375,7 +1381,7 @@
         <h4><a href="https://srinstitute.utoronto.ca/" target="_blank" rel="noopener">Schwartz Reisman Institute for Technology and Society</a></h4>
       </div>
       <div class="org-card">
-        <img src="images/meta.png?v=2" alt="Meta" />
+        <img class="sponsor-logo-meta" src="images/meta.png?v=2" alt="Meta" />
         <h4><a href="https://about.meta.com/" target="_blank" rel="noopener">Meta</a></h4>
       </div>
     </div>
